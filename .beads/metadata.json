@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "digikey_api",
+  "project_id": "752d96aa-d574-4b0e-bfac-e22fc2751512"
+}

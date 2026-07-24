@@ -23,3 +23,8 @@ token.json
 credentials.json
 .digikey/
 .gemini_key
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
