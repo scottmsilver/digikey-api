@@ -7,7 +7,19 @@ reference data, and 3-legged account auth. Human-readable tables by default;
 
 ## Install
 
+The quickest way — installs the `digikey` command onto your PATH in an
+isolated environment, no clone needed:
+
 ```bash
+pipx install git+https://github.com/scottmsilver/digikey-api
+# or, into the current environment:
+pip install git+https://github.com/scottmsilver/digikey-api
+```
+
+For local development (editable, with the test extras):
+
+```bash
+git clone https://github.com/scottmsilver/digikey-api
 cd digikey-api
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e ".[dev]"       # installs the `digikey` command
