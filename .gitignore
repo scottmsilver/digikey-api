@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+
+# Secrets — credentials & tokens never belong in git
+config.toml
+token.json
+.env
+*.secret
+
+# Defensive: any credential-shaped file, wherever it lands in the tree
+*.pem
+*.key
+credentials.json
+.digikey/
+.gemini_key
